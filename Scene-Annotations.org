@@ -1,8 +1,7 @@
 * Scene Annotations
 ** Genre Labels
 |----------+---------------+--------------|
-| Labels   | Sub-Labels    |        Class |
-|          |               | Distribution |
+| Labels   | Sub-Labels    |        Class Distribution|
 |----------+---------------+--------------|
 | Suspense |               |        0.301 |
 |          | Chase         |        0.012 |
@@ -17,8 +16,7 @@
 ** Content Labels
 
 |------------------+------------------+--------------|
-| Labels           | Sub-Labels       |        Class |
-|                  |                  | Distribution |
+| Labels           | Sub-Labels       | Class Distribution |
 |------------------+------------------+--------------|
 | Conversation     |                  |        0.706 |
 |                  | Aggressive       |        0.011 |
