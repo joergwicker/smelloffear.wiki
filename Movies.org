@@ -6,18 +6,18 @@
 |---------------------------------------+-----+--------------|
 | Belle & Sebastian                     |   3 |              |
 | Bolshoi: Dornr\"oschen                |   1 |              |
-| Buddy                                 |  17 | $\checkmark$ |
+| Buddy                                 |  17 | \checkmark |
 | Carrie                                |   7 |              |
 | Cloudy with a Chance of Meatballs 2   |   2 |              |
 | The Counselor                         |   3 |              |
 | Walking with Dinosaurs                |  15 |              |
 | Suck Me Shakespeer                    |   5 |              |
-| The Hobbit -- The Desolation of Smaug |  15 | $\checkmark$ |
-| Hunger Games 2 -- Catching Fire       |  10 | $\checkmark$ |
+| The Hobbit -- The Desolation of Smaug |  15 | \checkmark |
+| Hunger Games 2 -- Catching Fire       |  10 | \checkmark |
 | The Little Ghost                      |   4 |              |
 | Journey to the Christmas Star         |   4 |              |
-| Machete Kills                         |   2 | $\checkmark$ |
-| The Physician                         |   1 |              |
-| Paranormal Activity: The Marked Ones  |   4 | $\checkmark$ |
-| The Secret Life of Walter Mitty       |  15 | $\checkmark$ |
+| Machete Kills                         |   2 | \checkmark |
+| The Physician                         |   1 |             |
+| Paranormal Activity: The Marked Ones  |   4 | \checkmark |
+| The Secret Life of Walter Mitty       |  15 | \checkmark |
 |---------------------------------------+-----+--------------|
