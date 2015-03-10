@@ -1,4 +1,6 @@
 * Experimental Results
 
-** [[http://fantomas.informatik.uni-mainz.de/sof/trees][Learned Decision Trees]]
-** [[http://fantomas.informatik.uni-mainz.de/sof/sigs][Causalities]]
+** Trained Decision Trees
+All trained decision trees for the scene labels can be found here: [[http://fantomas.informatik.uni-mainz.de/sof/trees][Learned Decision Trees]]
+** Causalities
+The learned causalities between scene labels and VOC concentrations can be found here: [[http://fantomas.informatik.uni-mainz.de/sof/sigs][Causalities]]
