@@ -2,11 +2,15 @@
 
 * Holdout
 
-All performances when using 1/3 holdout test set can be found here: [[http://fantomas.informatik.uni-mainz.de/sof/bplots/labelsAllOneThirdHoldout.png][Holdout - Labels]] [[http://fantomas.informatik.uni-mainz.de/sof/bplots/massesAllOneThirdHoldout.png][Holdout - Masses]]
+All performances when using 1/3 holdout test set can be found here: 
+[[http://fantomas.informatik.uni-mainz.de/sof/bplots/labelsAllOneThirdHoldout.png][Holdout - Labels]] 
+[[http://fantomas.informatik.uni-mainz.de/sof/bplots/massesAllOneThirdHoldout.png][Holdout - Masses]]
 
 * Leave One Movie Out
 
-All performances when using single movies as test set can be found here: [[http://fantomas.informatik.uni-mainz.de/sof/bplots/labelsAllEachMovie.png][Leave Movie Out - Labels]] [[http://fantomas.informatik.uni-mainz.de/sof/bplots/massesAllEachMovie.png][Leave Movie Out - Masses]]
+All performances when using single movies as test set can be found here: 
+[[http://fantomas.informatik.uni-mainz.de/sof/bplots/labelsAllEachMovie.png][Leave Movie Out - Labels]] 
+[[http://fantomas.informatik.uni-mainz.de/sof/bplots/massesAllEachMovie.png][Leave Movie Out - Masses]]
 
 * Trained Decision Trees
 All trained decision trees for the scene labels can be found here: [[http://fantomas.informatik.uni-mainz.de/sof/trees][Learned Decision Trees]]
