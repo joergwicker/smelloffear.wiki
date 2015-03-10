@@ -18,7 +18,7 @@ All performances when using single movies as test set can be found here:
 
 * Trained Decision Trees
 All trained decision trees for the scene labels can be found here: [[http://fantomas.informatik.uni-mainz.de/sof/trees][Learned Decision Trees]]
-The mapping of file name to scene label is in the file labels.org.txt.
+The mapping of file name to scene label is in the file [[http://fantomas.informatik.uni-mainz.de/sof/trees/labels.org.txt][labels.org.txt]].
 * Causalities
 The learned causalities between scene labels and VOC concentrations can be found here: [[http://fantomas.informatik.uni-mainz.de/sof/sigs][Causalities]]
 The first column is the p-value, the second the corresponding mass, the third is the area under ROC curve. The file name gives the scene label.
