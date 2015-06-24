@@ -7,7 +7,6 @@
 |          | Chase         |        0.012 |
 |          | Hidden Threat |        0.006 |
 |          | Hiding        |        0.003 |
-| \hline   |               |              |
 | Comedy   |               |        0.127 |
 | Mystery  |               |        0.001 |
 | Drama    |               |        0.098 |
