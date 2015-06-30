@@ -1,9 +1,13 @@
 Here is the list of predicted causalities for the labels-mass relationship. Note that this is calculated on the more recent annotations and differs from the results presented in the KDD paper. In the KDD version, the labelings were done by avereging over 2-3 annotations per movie, the labelings for these results were averaged over 5-6 annotations per movie.
 
+The first row of the table gives the base performance in terms of area under ROC curve, when leaving out no mass in the prediction, all following rows give the mass which is left out in the first column, the significance level or p-value in the secong, and the new performance in terms of area under ROC curve as third column. 
+
 
 * suspense
 
-| none      |   sig | 0.75999 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.75999 |
 |-----------+-------+---------|
 | m63.0071  | 0.079 | 0.75616 |
 | m119.0490 | 0.083 | 0.75643 |
@@ -140,7 +144,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * chase
 
-| none      |   sig | 0.55248 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.55248 |
 |-----------+-------+---------|
 | m122.1089 | 0.128 | 0.47477 |
 | m100.0843 | 0.135 | 0.47568 |
@@ -257,7 +263,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * hidden
 
-| none      |   sig | 0.81434 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.81434 |
 |-----------+-------+---------|
 | m92.9510  | 0.066 | 0.78821 |
 | m80.9449  | 0.084 | 0.77801 |
@@ -368,7 +376,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * hiding
 
-| none      |   sig | 0.77584 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.77584 |
 |-----------+-------+---------|
 | m127.0766 | 0.126 | 0.72788 |
 | CO2       | 0.136 | 0.75177 |
@@ -443,7 +453,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * comedy
 
-| none      |   sig | 0.77843 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.77843 |
 |-----------+-------+---------|
 | m235.2084 | 0.010 | 0.75878 |
 | m111.0800 | 0.031 | 0.76360 |
@@ -687,7 +699,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * romantic_comedy
 
-| none      |   sig | 0.64740 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.64740 |
 |-----------+-------+---------|
 | m85.0284  | 0.053 | 0.58531 |
 | m85.0648  | 0.055 | 0.59292 |
@@ -858,7 +872,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * mystery
 
-| none      |   sig | 0.79193 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.79193 |
 |-----------+-------+---------|
 | m217.2035 | 0.024 | 0.73270 |
 | m108.9587 | 0.030 | 0.69253 |
@@ -1032,7 +1048,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * romance
 
-| none      |   sig | 0.55738 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.55738 |
 |-----------+-------+---------|
 | m95.0491  | 0.157 | 0.54349 |
 | m79.0022  | 0.165 | 0.54388 |
@@ -1091,7 +1109,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * drama
 
-| none      |   sig | 0.54073 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.54073 |
 |-----------+-------+---------|
 | m147.0370 | 0.069 | 0.52965 |
 | m80.9922  | 0.093 | 0.52669 |
@@ -1186,7 +1206,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * everyday_life
 
-| none      |   sig | 0.61331 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.61331 |
 |-----------+-------+---------|
 | m127.0766 | 0.025 | 0.58251 |
 | m76.0440  | 0.030 | 0.59028 |
@@ -1468,7 +1490,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * dream
 
-| none      |   sig | 0.66665 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.66665 |
 |-----------+-------+---------|
 | m153.0559 | 0.106 | 0.65204 |
 | m44.9998  | 0.178 | 0.65490 |
@@ -1600,7 +1624,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * landscape
 
-| none      |   sig | 0.58553 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.58553 |
 |-----------+-------+---------|
 | m111.0440 | 0.059 | 0.57485 |
 | m77.0290  | 0.060 | 0.57380 |
@@ -1681,7 +1707,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * conversation
 
-| none      |   sig | 0.52544 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.52544 |
 |-----------+-------+---------|
 | m49.0578  | 0.131 | 0.52287 |
 | m43.0178  | 0.237 | 0.52270 |
@@ -1708,7 +1736,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * aggressive
 
-| none      |   sig | 0.67441 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.67441 |
 |-----------+-------+---------|
 | m47.0128  | 0.070 | 0.65940 |
 | m100.9380 | 0.078 | 0.66096 |
@@ -1823,7 +1853,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * conv._main_actor
 
-| none      |   sig | 0.62203 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.62203 |
 |-----------+-------+---------|
 | m83.0510  | 0.004 | 0.61581 |
 | m217.1431 | 0.004 | 0.61638 |
@@ -2084,7 +2116,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * action
 
-| none      |   sig | 0.61476 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.61476 |
 |-----------+-------+---------|
 | m80.9449  | 0.119 | 0.60809 |
 | m80.9922  | 0.369 | 0.61128 |
@@ -2122,7 +2156,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * death
 
-| none      |   sig | 0.61551 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.61551 |
 |-----------+-------+---------|
 | m120.9533 | 0.082 | 0.58864 |
 | m193.1580 | 0.171 | 0.59612 |
@@ -2194,7 +2230,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * running
 
-| none      |   sig | 0.54778 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.54778 |
 |-----------+-------+---------|
 | m64.9278  | 0.104 | 0.53571 |
 | m113.0961 | 0.110 | 0.53750 |
@@ -2331,7 +2369,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * recovery
 
-| none      |   sig | 0.41966 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.41966 |
 |-----------+-------+---------|
 | m48.0542  | 0.093 | 0.35453 |
 | m124.0358 | 0.173 | 0.35394 |
@@ -2406,7 +2446,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * laughter
 
-| none      |   sig | 0.56260 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.56260 |
 |-----------+-------+---------|
 | m129.0700 | 0.057 | 0.53832 |
 | m44.9998  | 0.107 | 0.52137 |
@@ -2545,7 +2587,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * sleeping
 
-| none      |   sig | 0.76258 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.76258 |
 |-----------+-------+---------|
 | m85.1012  | 0.096 | 0.69638 |
 | m101.0230 | 0.249 | 0.72038 |
@@ -2585,7 +2629,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * sex
 
-| none      |   sig | 0.56880 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.56880 |
 |-----------+-------+---------|
 | m137.0600 | 0.009 | 0.48140 |
 | m63.0071  | 0.013 | 0.47551 |
@@ -2823,7 +2869,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * kissing
 
-| none      |   sig | 0.56433 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.56433 |
 |-----------+-------+---------|
 | m107.0491 | 0.036 | 0.53020 |
 | m147.0370 | 0.088 | 0.54641 |
@@ -2907,7 +2955,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * crying
 
-| none      |   sig | 0.60276 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.60276 |
 |-----------+-------+---------|
 | m79.0022  | 0.053 | 0.56798 |
 | m131.0850 | 0.091 | 0.57524 |
@@ -3053,7 +3103,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * main_char._cry
 
-| none      |   sig | 0.58279 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.58279 |
 |-----------+-------+---------|
 | m133.0533 | 0.105 | 0.55737 |
 | m139.1540 | 0.209 | 0.56839 |
@@ -3078,7 +3130,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * injury
 
-| none      |   sig | 0.84929 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.84929 |
 |-----------+-------+---------|
 | m374.0818 | 0.004 | 0.81808 |
 | m73.9472  | 0.015 | 0.82840 |
@@ -3378,7 +3432,9 @@ Here is the list of predicted causalities for the labels-mass relationship. Note
 
 * sudden_shock
 
-| none      |   sig | 0.55326 |
+| mass      |   sig |     AUC |
+|-----------+-------+---------|
+| none      |       | 0.55326 |
 |-----------+-------+---------|
 | m151.0473 | 0.013 | 0.52935 |
 | m92.9510  | 0.022 | 0.53158 |
