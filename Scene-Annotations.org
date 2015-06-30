@@ -4,7 +4,7 @@
 |------------------+--------+--------------|
 | suspense         |        |        0.283 |
 |                  | chase  |        0.002 |
-|                  | hidden |        0.005 |
+|                  | hidden threat |        0.005 |
 |                  | hiding |        0.002 |
 | comedy           |        |        0.054 |
 | romantic comedy  |        |        0.002 |
