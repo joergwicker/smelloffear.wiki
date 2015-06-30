@@ -1,4 +1,4 @@
-This page is similar to the =Causalities= page, yet only high predicted causalities are given.
+This page is similar to the [[https://github.com/jorro/smelloffear/wiki/Causalities][Causalities]] page, yet only high predicted causalities are given.
 
 * comedy
 
