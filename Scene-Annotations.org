@@ -1,35 +1,39 @@
 * Scene Annotations
-| label name       | distribution |
-|------------------+--------------|
-| suspense         |        0.283 |
-| chase            |        0.002 |
-| hidden           |        0.005 |
-| hiding           |        0.002 |
-| comedy           |        0.054 |
-| romantic comedy  |        0.002 |
-| mystery          |        0.002 |
-| romance          |        0.014 |
-| drama            |        0.019 |
-| everyday life    |        0.025 |
-| dream            |        0.016 |
-| landscape        |        0.040 |
-| conversation     |        0.680 |
-| aggressive       |        0.008 |
-| conv. main actor |        0.321 |
-| action           |        0.141 |
-| death            |        0.022 |
-| running          |        0.031 |
-| recovery         |        0.001 |
-| laughter         |        0.004 |
-| sleeping         |        0.001 |
-| blood (violence) |        0.028 |
-| sex              |        0.003 |
-| kissing          |        0.009 |
-| crying           |        0.007 |
-| main char. cry   |        0.006 |
-| injury           |        0.008 |
-| sudden shock     |        0.026 |
+** Genre labels
+| sub-label        | label  | distribution |
+|------------------+--------+--------------|
+| suspense         |        |        0.283 |
+|                  | chase  |        0.002 |
+|                  | hidden |        0.005 |
+|                  | hiding |        0.002 |
+| comedy           |        |        0.054 |
+| romantic comedy  |        |        0.002 |
+| mystery          |        |        0.002 |
+| romance          |        |        0.014 |
+| drama            |        |        0.019 |
 
+** Content labels
+| sub-label        | label            | distribution |
+|------------------+------------------+--------------|
+| everyday life    |                  |        0.025 |
+| dream            |                  |        0.016 |
+| landscape        |                  |        0.040 |
+| conversation     |                  |        0.680 |
+|                  | aggressive       |        0.008 |
+|                  | conv. main actor |        0.321 |
+| action           |                  |        0.141 |
+| death            |                  |        0.022 |
+| running          |                  |        0.031 |
+| recovery         |                  |        0.001 |
+| laughter         |                  |        0.004 |
+| sleeping         |                  |        0.001 |
+| blood (violence) |                  |        0.028 |
+| sex              |                  |        0.003 |
+| kissing          |                  |        0.009 |
+| crying           |                  |        0.007 |
+|                  | main char. cry   |        0.006 |
+| injury           |                  |        0.008 |
+| sudden shock     |                  |        0.026 |
 
 * Old annotations 
 Used in the KDD 2015 Paper.
