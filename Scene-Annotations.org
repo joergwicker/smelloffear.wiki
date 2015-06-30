@@ -1,4 +1,7 @@
 * Scene Annotations
+
+This is the class distributions of the labels based on averaging 5 distinct labelings per movie. 3 of 5 annotators had to agree in a slot of 30 seconds to set a label to positive. 
+
 ** Genre labels
 | sub-label        | label  | distribution |
 |------------------+--------+--------------|
@@ -36,7 +39,7 @@
 | sudden shock     |                  |        0.026 |
 
 * Old annotations 
-Used in the KDD 2015 Paper.
+Used in the KDD 2015 Paper. This is the class distributions of the labels based on averaging 2-3 distinct labelings per movie. 2 of 3 annotators had to agree (in the case of only 2 labelings, only one annotator had to activate this label) in a slot of 30 seconds to set a label to positive. 
 ** Genre Labels
 |----------+---------------+--------------|
 | Labels   | Sub-Labels    |        Class Distribution|
