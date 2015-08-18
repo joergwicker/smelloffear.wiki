@@ -1,7 +1,7 @@
 This repository stores the Smell of Fear data set. In the wiki, detailed results from our experiments and more information on the data set is given.
 
 
-Results of the experiments are on the pages [Causalities], [Experimental Results], [Top Causalities].
+Results of the experiments are on the pages [[Causalities]], [Experimental Results], [Top Causalities].
     
 [Movies] gives a summary on the shown and selected movies, [Scene Annotations] summarizes the labels for the scene annotations, and [Screenings] gives the detailed start and end times of the movies in the KDD paper.
 
